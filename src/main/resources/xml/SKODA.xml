@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<car>
+    <brand>SKODA</brand>
+    <model>Octavia</model>
+    <year>2022</year>
+    <engineVolume>1.5</engineVolume>
+    <electric>false</electric>
+    <segment>C</segment>
+    <part>
+        <name>Infotainment Unit</name>
+        <serialNumber>SKD-INF-100</serialNumber>
+        <price>590.00</price>
+        <available>true</available>
+    </part>
+    <part>
+        <name>Front Bumper</name>
+        <serialNumber>SKD-BMP-200</serialNumber>
+        <price>340.75</price>
+        <available>true</available>
+    </part>
+    <part>
+        <name>Alternator</name>
+        <serialNumber>SKD-ALT-300</serialNumber>
+        <price>260.25</price>
+        <available>false</available>
+    </part>
+</car>

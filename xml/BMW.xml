@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<car>
+    <brand>BMW</brand>
+    <model>320d</model>
+    <year>2021</year>
+    <engineVolume>2.0</engineVolume>
+    <electric>true</electric>
+    <segment>D</segment>
+    <part>
+        <name>Engine</name>
+        <serialNumber>BMW-ENG-320D</serialNumber>
+        <price>4200.0</price>
+        <available>true</available>
+    </part>
+    <part>
+        <name>Turbocharger</name>
+        <serialNumber>BMW-TUR-112</serialNumber>
+        <price>980.5</price>
+        <available>true</available>
+    </part>
+    <part>
+        <name>Headlight Left</name>
+        <serialNumber>BMW-HL-045</serialNumber>
+        <price>640.99</price>
+        <available>false</available>
+    </part>
+</car>

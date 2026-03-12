@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<car>
+    <brand>AUDI</brand>
+    <model>A6</model>
+    <year>2020</year>
+    <engineVolume>2.0</engineVolume>
+    <electric>false</electric>
+    <segment>E</segment>
+    <part>
+        <name>Automatic Gearbox</name>
+        <serialNumber>AUDI-GBX-210</serialNumber>
+        <price>3100.0</price>
+        <available>true</available>
+    </part>
+    <part>
+        <name>MMI Display</name>
+        <serialNumber>AUDI-MMI-551</serialNumber>
+        <price>870.0</price>
+        <available>true</available>
+    </part>
+    <part>
+        <name>Rear Camera</name>
+        <serialNumber>AUDI-CAM-876</serialNumber>
+        <price>280.4</price>
+        <available>true</available>
+    </part>
+</car>
